@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Track your order — Maison Nova</title>
+<meta name="description" content="Enter your order number to follow your package every step of the way.">
+<meta name="theme-color" content="#F8EBDD">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="announce">🚚 Free shipping on orders over $75 · 30-day easy returns</div>
+<header class="site"><div class="container nav">
+  <a class="logo" href="index.html">Maison<span>Nova</span></a>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="shop.html">Shop</a></li>
+    <li><a class="active" href="track.html">Track order</a></li>
+    <li><a href="cart.html">Checkout</a></li>
+  </ul>
+  <div style="display:flex;gap:.6rem;align-items:center">
+    <a class="cart-btn" href="cart.html">🛒 Cart <span class="count">0</span></a>
+    <button class="menu-toggle" aria-label="Menu">☰</button>
+  </div>
+</div></header>
+
+<main class="container" style="max-width:760px">
+  <div class="crumbs"><a href="index.html">Home</a> / Track order</div>
+  <div class="page-head"><h1 style="font-size:clamp(2rem,4vw,3rem)">Track your order</h1><p>Enter the order number from your confirmation to see where your package is.</p></div>
+  <form class="panel" id="trackForm" style="display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.5rem">
+    <input type="text" id="orderNum" placeholder="e.g. MN-AB12CD" required style="flex:1;min-width:200px">
+    <button class="btn" type="submit">Track</button>
+  </form>
+  <div id="trackResult" style="margin-bottom:3rem"></div>
+</main>
+
+<footer class="site"><div class="container">
+  <div class="foot-grid">
+    <div><a class="logo" href="index.html" style="color:#fff">Maison<span>Nova</span></a><p style="margin-top:.8rem;max-width:300px">Smart finds that upgrade everyday life.</p></div>
+    <div><h4>Shop</h4><ul><li><a href="shop.html?cat=nursery">Nursery</a></li><li><a href="shop.html?cat=kitchen">Kitchen</a></li><li><a href="shop.html?cat=car">Car</a></li><li><a href="shop.html?cat=desk">Desk</a></li></ul></div>
+    <div><h4>Help</h4><ul><li><a href="track.html">Track my order</a></li><li><a href="cart.html">Cart &amp; checkout</a></li><li><a href="mailto:hello@maisonnova.example">Contact us</a></li></ul></div>
+    <div><h4>Policies</h4><ul><li>Shipping: 3–7 business days</li><li>Returns: 30 days</li><li>Secure payments</li></ul></div>
+  </div>
+  <div class="copy"><span>© <span id="year">2026</span> Maison Nova. All rights reserved.</span><span>Made with care.</span></div>
+</div></footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

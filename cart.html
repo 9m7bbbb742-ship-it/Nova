@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your cart &amp; checkout — Maison Nova</title>
+<meta name="description" content="Review your cart and complete your order with secure checkout.">
+<meta name="theme-color" content="#F8EBDD">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="announce">🚚 Free shipping on orders over $75 · 30-day easy returns</div>
+<header class="site"><div class="container nav">
+  <a class="logo" href="index.html">Maison<span>Nova</span></a>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="shop.html">Shop</a></li>
+    <li><a href="track.html">Track order</a></li>
+    <li><a class="active" href="cart.html">Checkout</a></li>
+  </ul>
+  <div style="display:flex;gap:.6rem;align-items:center">
+    <a class="cart-btn" href="cart.html">🛒 Cart <span class="count">0</span></a>
+    <button class="menu-toggle" aria-label="Menu">☰</button>
+  </div>
+</div></header>
+
+<main class="container">
+  <div class="crumbs"><a href="index.html">Home</a> / Cart</div>
+  <div class="page-head"><h1 style="font-size:clamp(2rem,4vw,3rem)">Your cart</h1></div>
+  <div id="cartWrap">
+    <div class="ship-bar" data-render="shipbar"></div>
+    <div class="cart-layout">
+      <div class="panel" data-render="cart"></div>
+      <div>
+        <div class="panel" style="margin-bottom:1rem"><h3>Order summary</h3><div id="summary"></div></div>
+        <form class="panel" id="checkout">
+          <h3>Secure checkout</h3>
+          <div class="field"><label for="name">Full name</label><input type="text" id="name" name="name" required autocomplete="name"></div>
+          <div class="field"><label for="email">Email</label><input type="email" id="email" name="email" required autocomplete="email"></div>
+          <div class="field"><label for="addr">Shipping address</label><input type="text" id="addr" name="address" required autocomplete="street-address"></div>
+          <div class="two">
+            <div class="field"><label for="city">City</label><input type="text" id="city" name="city" required></div>
+            <div class="field"><label for="zip">Postal code</label><input type="text" id="zip" name="zip" required></div>
+          </div>
+          <button class="btn" id="payBtn" type="submit" style="width:100%">Place my order</button>
+          <p class="note">🔒 Demo checkout: no payment is processed. Connect Stripe or PayPal to accept real payments (see README).</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site"><div class="container">
+  <div class="foot-grid">
+    <div><a class="logo" href="index.html" style="color:#fff">Maison<span>Nova</span></a><p style="margin-top:.8rem;max-width:300px">Smart finds that upgrade everyday life.</p></div>
+    <div><h4>Shop</h4><ul><li><a href="shop.html?cat=nursery">Nursery</a></li><li><a href="shop.html?cat=kitchen">Kitchen</a></li><li><a href="shop.html?cat=car">Car</a></li><li><a href="shop.html?cat=desk">Desk</a></li></ul></div>
+    <div><h4>Help</h4><ul><li><a href="track.html">Track my order</a></li><li><a href="cart.html">Cart &amp; checkout</a></li><li><a href="mailto:hello@maisonnova.example">Contact us</a></li></ul></div>
+    <div><h4>Policies</h4><ul><li>Shipping: 3–7 business days</li><li>Returns: 30 days</li><li>Secure payments</li></ul></div>
+  </div>
+  <div class="copy"><span>© <span id="year">2026</span> Maison Nova. All rights reserved.</span><span>Made with care.</span></div>
+</div></footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
